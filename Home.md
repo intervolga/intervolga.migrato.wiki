@@ -37,7 +37,7 @@
   * иначе
     * Сделать pull
     * > git pull origin <имя ветки>
-* Выполнить [импорт](https://github.com/intervolga/migrato/wiki/%D0%A0%D0%B0%D0%B1%D0%BE%D1%82%D0%B0-%D1%81-%D0%BC%D0%BE%D0%B4%D1%83%D0%BB%D0%B5%D0%BC)
+* Выполнить [импорт](https://github.com/intervolga/intervolga.migrato/wiki/%D0%A0%D0%B0%D0%B1%D0%BE%D1%82%D0%B0-%D1%81-%D0%BC%D0%BE%D0%B4%D1%83%D0%BB%D0%B5%D0%BC#import)
 * > php run.php import -v
 
 На prod сайт выполняются все шаги, кроме первых валидации, автоисправления ошибок и экспорта.
